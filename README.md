@@ -1,6 +1,6 @@
 # Hobby Projects
 
-In this repo I've added some small projects I've been working on to fulfil a purpose, to try new things, or just to have fun
+In this repo I've added some small projects I've been working on to fulfill a purpose, to try new things, or just to have fun
 
 ## julklappsspel_timer
 
